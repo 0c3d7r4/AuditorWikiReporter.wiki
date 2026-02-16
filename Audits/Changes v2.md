@@ -74,7 +74,7 @@
   - 🔃 14 [types changed](v2/2.0.3#changed-com.google.protobuf)
   - ➡️ 94 [members added](v2/2.0.3#added-members-com.google.protobuf) across 22 existing types
   - 🔽 1 [member removed](v2/2.0.3#removed-members-com.google.protobuf) from 1 type
-  - 🔣 [178 housekeeping](#housekeeping-com.google.protobuf) chores
+  - 🔣 178 [housekeeping chores](#housekeeping-com.google.protobuf)
 
 ## [2.1.0](2.1.0)
 
@@ -82,7 +82,7 @@
   - 🆕 4 new [types introduced](v2/2.1.0#new-com.google.protobuf)
   - 🔃 4 [types changed](v2/2.1.0#changed-com.google.protobuf)
   - ➡️ 185 [members added](v2/2.1.0#added-members-com.google.protobuf) across 29 existing types
-  - 🔣 [3 housekeeping](#housekeeping-com.google.protobuf) chores
+  - 🔣 3 [housekeeping chores](#housekeeping-com.google.protobuf)
 
 ## [2.2.0](2.2.0)
 
@@ -92,7 +92,7 @@
   - 🔄 6 [members changed](v2/2.2.0#changed-members-com.google.protobuf) in 2 types
   - ➡️ 201 [members added](v2/2.2.0#added-members-com.google.protobuf) across 54 existing types
   - 🔽 181 [members removed](v2/2.2.0#removed-members-com.google.protobuf) from 48 types
-  - 🔣 [204 housekeeping](#housekeeping-com.google.protobuf) chores
+  - 🔣 204 [housekeeping chores](#housekeeping-com.google.protobuf)
 
 ## [2.3.0](2.3.0)
 
@@ -109,12 +109,12 @@
   - 🔄 18 [members changed](v2/2.4.0a#changed-members-com.google.protobuf) in 18 types
   - ➡️ 427 [members added](v2/2.4.0a#added-members-com.google.protobuf) across 57 existing types
   - 🔽 52 [members removed](v2/2.4.0a#removed-members-com.google.protobuf) from 33 types
-  - 🔣 [5 housekeeping](#housekeeping-com.google.protobuf) chores
+  - 🔣 5 [housekeeping chores](#housekeeping-com.google.protobuf)
 
 ## [2.4.1](2.4.1)
 
 
-  - 🔣 [6 housekeeping](#housekeeping-com.google.protobuf) chores
+  - 🔣 6 [housekeeping chores](#housekeeping-com.google.protobuf)
 
 ## [2.5.0](2.5.0)
 
@@ -124,7 +124,7 @@
   - 🔄 11 [members changed](v2/2.5.0#changed-members-com.google.protobuf) in 3 types
   - ➡️ 308 [members added](v2/2.5.0#added-members-com.google.protobuf) across 73 existing types
   - 🔽 4 [members removed](v2/2.5.0#removed-members-com.google.protobuf) from 2 types
-  - 🔣 [1188 housekeeping](#housekeeping-com.google.protobuf) chores
+  - 🔣 1188 [housekeeping chores](#housekeeping-com.google.protobuf)
 
 ## [2.6.0](2.6.0)
 
@@ -134,7 +134,7 @@
   - 🔄 1 [member changed](v2/2.6.0#changed-members-com.google.protobuf) in 1 type
   - ➡️ 259 [members added](v2/2.6.0#added-members-com.google.protobuf) across 58 existing types
   - 🔽 34 [members removed](v2/2.6.0#removed-members-com.google.protobuf) from 14 types
-  - 🔣 [17 housekeeping](#housekeeping-com.google.protobuf) chores
+  - 🔣 17 [housekeeping chores](#housekeeping-com.google.protobuf)
 
 ## [2.6.1](2.6.1)
 
