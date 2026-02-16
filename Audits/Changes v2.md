@@ -1,6 +1,3 @@
----
-title: 'Changes v2'
----
 <table>
 <tr>
 <th></th>
