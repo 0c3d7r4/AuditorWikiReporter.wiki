@@ -91,6 +91,7 @@
   - 🔃 11 [types changed](2.2.0#changed-com.google.protobuf)
   - 🔄 6 [members changed](2.2.0#changed-members-com.google.protobuf) in 2 types
   - ➡️ 201 [members added](2.2.0#added-members-com.google.protobuf) across 54 existing types
+  - ⏹ 5 [members deprecated](2.2.0#deprecated-com.google.protobuf) in 2 types
   - 🔽 181 [members removed](2.2.0#removed-members-com.google.protobuf) from 48 types
   - 🔣 205 [housekeeping chores](2.2.0#housekeeping-com.google.protobuf) in 204 members
 
